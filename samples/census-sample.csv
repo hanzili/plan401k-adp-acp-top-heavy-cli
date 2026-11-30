@@ -1,0 +1,11 @@
+Employee Name,Department,Age,Eligible,CurrentComp,PriorYearComp,ElectiveDeferral,EmployerMatch,OwnershipPct,IsOfficer,AccountBalance
+"Rostova, Elena (Founder/CEO)",Executive,61,Yes,"$420,000","$420,000","$23,200","$9,000",40%,Yes,"$680,000"
+"Vance, Marcus (VP Sales)",Sales,54,Yes,"$260,000","$260,000","$24,500","$6,500",0%,Yes,"$410,000"
+"Nair, Priya (Principal Eng)",Engineering,38,Yes,"$180,000","$180,000","$23,400","$5,400",0%,No,"$145,000"
+"Rostova, Alex (Owner Spouse §318)",Operations,45,Yes,"$90,000","$90,000","$12,600","$2,700",40%,No,"$95,000"
+"Meyer, Lucas (Sr Analyst)",Finance,34,Yes,"$110,000","$110,000","$8,800","$3,300",0%,No,"$120,000"
+"Kim, Chloe (Product Manager)",Product,31,Yes,"$95,000","$95,000","$5,700","$2,850",0%,No,"$95,000"
+"Patel, Aiden (Account Exec)",Sales,29,Yes,"$80,000","$80,000","$4,000","$2,400",0%,No,"$70,000"
+"Morales, Sofia (Ops Lead)",Operations,36,Yes,"$65,000","$65,000","$3,250","$1,950",0%,No,"$55,000"
+"Wright, Noah (Support Spec)",Support,26,Yes,"$50,000","$50,000","$1,500","$1,500",0%,No,"$30,000"
+"Torres, Leo (Warehouse Coord)",Logistics,24,Yes,"$40,000","$40,000","$0","$0",0%,No,"$0"

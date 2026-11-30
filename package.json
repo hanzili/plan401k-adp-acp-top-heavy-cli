@@ -1,0 +1,41 @@
+{
+  "name": "plan401k-adp-acp-top-heavy-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for U.S. 401(k) ERISA nondiscrimination testing: 2025/2026 IRS limits ($350k/$360k 401(a)(17), $23.5k/$24.5k 402(g), $11,250 SECURE 2.0 Age 60-63 Super Catch-Up), 3-bracket ADP/ACP tests, exact Two-Step HCE Leveling Refunds, Form 5330 10% excise tax, Bottom-Up QNEC vs Safe Harbor 3%/4%, IRC 416 Top-Heavy (>60%), and DOL Form 5500 100-balance IQPA audit detection.",
+  "type": "module",
+  "main": "src/engine.mjs",
+  "exports": {
+    ".": "./src/engine.mjs"
+  },
+  "bin": {
+    "plan401k": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "401k",
+    "erisa",
+    "adp-testing",
+    "form-5500",
+    "top-heavy",
+    "payroll",
+    "benefits",
+    "hr-tech",
+    "compliance",
+    "cli",
+    "local-first",
+    "nodejs",
+    "zero-dependency"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://plan401k.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/plan401k-adp-acp-top-heavy-cli.git"
+  }
+}
